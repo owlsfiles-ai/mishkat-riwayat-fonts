@@ -1,5 +1,12 @@
 # مشكاة وسراج الروايات — بدائل عرض حرة
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `mishkat-riwayat-fonts-v0.1.0.zip`](https://github.com/owlsfiles-ai/mishkat-riwayat-fonts/releases/download/v0.1.0/mishkat-riwayat-fonts-v0.1.0.zip)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/mishkat-riwayat-fonts/releases)
+<!-- downloads:end -->
+
 أربعون خطًا عربيًا حرًّا برخصة SIL OFL 1.1: الروايات العشرون للقراءات
 العشر، كل رواية بخطّين بصريين مختلفين ظاهرًا، بأسماء بديلة مستقلة لا
 تنتحل أحدًا، **دون نسخ أي خط ملكي أو اسمه أو رسومه**.
